@@ -707,3 +707,17 @@ figcaption { margin-top: 0.5rem; }
   font-size: 1.15rem;
   margin-top: 1.5rem;
 }
+
+/* --- resumos em 1 página --- */
+.article blockquote {
+  margin: 0 0 1rem;
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-left: 3px solid var(--brass);
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text-secondary);
+}
+.article blockquote p { margin: 0; }
+.article ul.credit { list-style: none; padding-left: 0; }
+.article ul.credit li { margin: 0 0 0.35rem; }
+.article .resumo-note { font-size: 0.9rem; color: var(--text-secondary); }
