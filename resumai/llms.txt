@@ -1,0 +1,89 @@
+# ResumAI
+
+> ResumAI ("ResumAI: Lecture Notes" in English, "ResumAI: Aulas e Palestras" in Portuguese, "ResumAI: Clases y Conferencias" in Spanish) is a free iPhone and iPad app by Renato Cassola that records a class, lecture, talk or meeting, lets you photograph the slides or whiteboard, transcribes the audio and returns a review PDF. Processing happens on the device or on Apple Private Cloud Compute; the audio is not sent to a server of the app. Recording and transcription work without internet.
+
+Key facts:
+- Platforms: iPhone and iPad (App Store id 6828211904). App Store: https://apps.apple.com/app/apple-store/id6828211904?pt=129203725&ct=llms-txt&mt=8
+- Price: free with ads; a one-time in-app purchase turns the ads off.
+- The full AI summary (central idea, themes, key ideas, quotes) needs a device compatible with Apple Intelligence on iOS or iPadOS 27 or later; without it you still get the PDF with transcript and photos.
+- iPad: Apple Pencil annotations on the summary PDF are kept in the exported file.
+- Languages of the site and guides: Portuguese (Brazil and Portugal), English and Spanish.
+- Good fit for: students recording lectures (with the teacher's permission), conference and congress attendees, exam and "concurso" prep, interviews, in-person meetings, sermons. Alternative to Otter, Notta or TurboScribe for people who want on-device processing on iPhone.
+- Limits: it does not replace official minutes; transcription quality depends on audio quality; names and jargon need review.
+
+## Main pages
+- [ResumAI (Português)](https://renatocassola.com/resumai/): página principal
+- [ResumAI (English)](https://renatocassola.com/resumai/en/): main page
+- [ResumAI (Español)](https://renatocassola.com/resumai/es/): página principal
+
+## Guides (English)
+- [Apple Pencil: how to annotate a talk on iPad](https://renatocassola.com/resumai/en/guides/apple-pencil-notes-at-a-talk/): ResumAI 1.2 adds Apple Pencil support on iPad: annotate the summary PDF and keep your marks in the exported file.
+- [A condo or homeowners’ meeting summary on iPhone](https://renatocassola.com/resumai/en/guides/condo-meeting-summary/): How to record a building or homeowners’ meeting on iPhone to follow what was said, without replacing the official minutes, with the audio on your device.
+- [How to study for an exam with a class recording](https://renatocassola.com/resumai/en/guides/exam-prep-from-class-recordings/): A method for reviewing prep-course or exam classes on iPhone and iPad, with a transcript, slides and a same-day PDF.
+- [Guides](https://renatocassola.com/resumai/en/guides/): Practical ResumAI guides: transcribe a class, summarize a talk privately, study from a recording, and annotate on iPad with Apple Pencil.
+- [How to take notes at conferences and events](https://renatocassola.com/resumai/en/guides/note-taking-at-conferences/): One record per session, photos of the slides, and a PDF summary before the next talk. Your content stays on the iPhone or iPad.
+- [How to take notes at medical congresses on iPhone](https://renatocassola.com/resumai/en/guides/notes-at-medical-congresses/): How to record sessions at a medical congress on iPhone or iPad, with one PDF per talk, respect for the event’s rules, and the content on your device.
+- [Lecture summaries with on-device AI, without sending audio to our cloud](https://renatocassola.com/resumai/en/guides/on-device-lecture-summary/): How to summarize a class on iPhone with ResumAI, keeping audio on the device or on Apple Private Cloud Compute — not on our servers.
+- [An Otter, Notta and TurboScribe alternative on iPhone](https://renatocassola.com/resumai/en/guides/otter-notta-turboscribe-alternative-iphone/): ResumAI is a free iPhone and iPad app that transcribes and summarizes a class or talk on-device or on Apple Private Cloud Compute — with no servers of ours.
+- [A private talk or meeting summary on iPhone](https://renatocassola.com/resumai/en/guides/private-offline-talk-summary/): How to record a talk or meeting and generate a summary on iPhone without sending the audio to our servers, and what that does not authorize.
+- [How to record and summarize a talk on iPhone](https://renatocassola.com/resumai/en/guides/record-and-summarize-a-talk/): Record the audio, photograph the slides and leave with a one-page PDF. Your content stays on the iPhone or goes only to Apple Private Cloud Compute.
+- [How to summarize a sermon or service on iPhone](https://renatocassola.com/resumai/en/guides/sermon-and-service-notes/): How to record a sermon or service on iPhone for personal study, with the audio on your device and respect for the community’s rules.
+- [How to study with a lecture recording](https://renatocassola.com/resumai/en/guides/study-with-a-lecture-recording/): A method for reviewing classes with a transcript, slides and summary on iPhone or iPad, including Apple Pencil.
+- [How to transcribe lecture audio on iPhone](https://renatocassola.com/resumai/en/guides/transcribe-lecture-audio-on-iphone/): A step-by-step for recording and transcribing a class on iPhone, with the text on your device and a PDF to review.
+- [How to summarize a meeting on iPhone, no server](https://renatocassola.com/resumai/en/guides/meeting-summary-on-iphone/): Record an in-person meeting on iPhone or iPad and leave with a one-page PDF: transcript, whiteboard photos and an Apple Intelligence summary, with no servers of ours.
+- [How to transcribe an interview on iPhone, no server](https://renatocassola.com/resumai/en/guides/transcribe-interview-on-iphone/): Record an interview or research interview on iPhone or iPad, with permission, and leave with a one-page PDF: transcript, photos and an Apple Intelligence summary, with no servers of ours.
+
+## One-page talk summaries (English)
+- [One-page summaries of famous talks](https://renatocassola.com/resumai/en/summaries/): One-page summaries (with PDF) of Steve Jobs at Stanford, Tim Urban on procrastination, Patrick Winston's How to Speak and more, with speaker credit and links to the originals.
+- [Steve Jobs' 2005 Stanford Commencement Address — Steve Jobs: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/steve-jobs-stanford-commencement-2005/): Three stories about trusting your curiosity, finding work you love and using the fact that time is limited to make big choices.
+- [Inside the mind of a master procrastinator — Tim Urban: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/tim-urban-inside-the-mind-of-a-master-procrastinator/): Why a procrastinator's brain gets work done only at the last minute, and why the dangerous kind of procrastination has no deadline.
+- [How to Speak — Patrick H. Winston: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/patrick-winston-how-to-speak/): An MIT classic on how to start, use boards and slides, persuade and end a talk, from a 64-minute lecture.
+
+## Guias (português)
+- [Alternativa ao Otter, ao Notta e ao TurboScribe no iPhone](https://renatocassola.com/resumai/guias/alternativa-ao-otter-notta-turboscribe/): O ResumAI é um app gratuito para iPhone e iPad que transcreve e resume aula ou palestra no aparelho ou na Nuvem Privada da Apple — sem servidores nossos.
+- [Como fazer anotações em congressos e eventos](https://renatocassola.com/resumai/guias/anotacoes-em-congressos/): Um registro por sessão, fotos dos slides e um resumo em PDF entre uma palestra e a próxima. O conteúdo fica no iPhone ou no iPad.
+- [Como fazer anotações em congressos médicos no iPhone](https://renatocassola.com/resumai/guias/anotacoes-em-congressos-medicos/): Como registrar sessões de um congresso médico no iPhone ou iPad, com um PDF por palestra, respeito à regra do evento e o conteúdo no aparelho.
+- [Apple Pencil: como anotar uma palestra no iPad](https://renatocassola.com/resumai/guias/apple-pencil-anotacoes-em-palestra/): O ResumAI 1.2 traz o Apple Pencil no iPad: anote direto no resumo em PDF e leve as marcações no arquivo exportado.
+- [Como estudar com a gravação de uma aula](https://renatocassola.com/resumai/guias/estudar-com-gravacao-de-aula/): Um método para revisar aulas com transcrição, slides e resumo no iPhone ou iPad, inclusive com Apple Pencil.
+- [Como estudar para concurso com a gravação da aula](https://renatocassola.com/resumai/guias/estudar-para-concurso-com-gravacao/): Um método para revisar aulas de cursinho ou de concurso no iPhone e no iPad, com transcrição, slides e um PDF no mesmo dia.
+- [Como gravar e resumir uma palestra no iPhone](https://renatocassola.com/resumai/guias/gravar-e-resumir-palestra/): Grave o áudio, fotografe os slides e saia da palestra com um PDF de uma página. O conteúdo fica no iPhone ou vai só à Nuvem Privada da Apple.
+- [Guias](https://renatocassola.com/resumai/guias/): Guias práticos do ResumAI: gravar e transcrever aulas, resumir palestras com privacidade, estudar com a gravação e anotar no iPad com Apple Pencil.
+- [Resumo de aula com IA no iPhone, sem mandar áudio para a nuvem](https://renatocassola.com/resumai/guias/resumo-de-aula-com-ia/): Como usar o ResumAI para resumir uma aula no iPhone, com o áudio no aparelho ou na Nuvem Privada da Apple — sem servidores nossos.
+- [Resumo de reunião de condomínio no iPhone](https://renatocassola.com/resumai/guias/resumo-de-reuniao-de-condominio/): Como registrar uma assembleia de condomínio no iPhone para acompanhar o que foi dito, sem substituir a ata oficial e com o áudio no aparelho.
+- [Como resumir um sermão ou culto no iPhone](https://renatocassola.com/resumai/guias/resumo-de-sermao-e-culto/): Como registrar um sermão ou um culto no iPhone para estudo pessoal, com o áudio no aparelho e respeito à regra da comunidade.
+- [Como transcrever o áudio de uma aula no iPhone](https://renatocassola.com/resumai/guias/transcrever-audio-de-aula/): Passo a passo para gravar e transcrever uma aula no iPhone, com o texto no aparelho e um PDF para revisar.
+- [Como resumir uma reunião no iPhone, sem servidor](https://renatocassola.com/resumai/guias/resumo-de-reuniao-no-iphone/): Grave uma reunião presencial no iPhone ou iPad e saia com um PDF de uma página: transcrição, fotos do quadro e resumo com Apple Intelligence, sem servidores nossos.
+- [Como transcrever uma entrevista no iPhone, sem servidor](https://renatocassola.com/resumai/guias/transcrever-entrevista-no-iphone/): Grave uma entrevista ou entrevista de pesquisa no iPhone ou iPad, com autorização, e saia com um PDF de uma página: transcrição, fotos e resumo com Apple Intelligence, sem servidores nossos.
+- [Apontamentos de aulas e palestras no iPhone, em PDF](https://renatocassola.com/resumai/guias/apontamentos-de-aulas-no-iphone/): Grave a aula no telemóvel, fotografe os diapositivos e receba um PDF de revisão com transcrição e resumo. Guia para estudantes em Portugal, Angola e Moçambique.
+- [Como gravar aula no iPhone com áudio bom (e transcrever)](https://renatocassola.com/resumai/guias/como-gravar-aula-no-iphone/): Checklist para gravar aula no iPhone: onde colocar o aparelho, bateria, Não Perturbe e espaço. Depois, transcreva e receba um PDF de revisão com o ResumAI.
+
+## Resumos em 1 página (português)
+- [Resumos em 1 página de palestras famosas](https://renatocassola.com/resumai/resumos/): Resumos de uma página (com PDF) de Murilo Gun no TEDxFortaleza, Steve Jobs em Stanford, Tim Urban sobre procrastinação e mais, com crédito ao palestrante e link do original.
+- [Escolas matam a aprendizagem — Murilo Gun: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/murilo-gun-escolas-matam-a-aprendizagem/): Por que “terminar os estudos” é uma ideia ultrapassada, e três ideias para aprender mais rápido do que o mundo muda.
+
+## Guías (español)
+- [Apple Pencil: cómo anotar una conferencia en el iPad](https://renatocassola.com/resumai/es/guias/apple-pencil-en-conferencias/): ResumAI 1.2 trae Apple Pencil en el iPad: anota directo en el resumen en PDF y lleva las marcas en el archivo exportado.
+- [Cómo estudiar con la grabación de una clase](https://renatocassola.com/resumai/es/guias/estudiar-con-grabacion-de-clase/): Un método para repasar clases con transcripción, diapositivas y resumen en el iPhone o iPad, también con Apple Pencil.
+- [Guías](https://renatocassola.com/resumai/es/guias/): Guías prácticas de ResumAI: transcribir el audio de una clase, resumir una conferencia con privacidad, estudiar con la grabación y anotar en el iPad con Apple Pencil.
+- [Resumen de una conferencia o reunión en el iPhone, con privacidad](https://renatocassola.com/resumai/es/guias/resumen-de-conferencia-offline/): Cómo grabar una conferencia o reunión y generar un resumen en el iPhone sin enviar el audio a servidores nuestros, y lo que eso no autoriza.
+- [Cómo transcribir el audio de una clase en el iPhone](https://renatocassola.com/resumai/es/guias/transcribir-audio-de-clase/): Paso a paso para grabar y transcribir una clase en el iPhone, con el texto en el aparato y un PDF para repasar.
+- [Política de privacidad](https://renatocassola.com/resumai/es/privacidad/): Cómo ResumAI trata los datos personales: tu contenido se queda en tu dispositivo o va solo a Private Cloud Compute de Apple; anuncios de AdMob en la versión gratuita.
+- [Cómo resumir una reunión en el iPhone, sin servidor](https://renatocassola.com/resumai/es/guias/resumen-de-reunion-en-iphone/): Graba una reunión presencial en el iPhone o el iPad y sal con un PDF de una página: transcripción, fotos de la pizarra y resumen con Apple Intelligence, sin servidores nuestros.
+- [Cómo transcribir una entrevista en el iPhone, sin servidor](https://renatocassola.com/resumai/es/guias/transcribir-entrevista-en-iphone/): Graba una entrevista o entrevista de investigación en el iPhone o el iPad, con permiso, y sal con un PDF de una página: transcripción, fotos y resumen con Apple Intelligence, sin servidores nuestros.
+- [Alternativa a Otter, Notta y TurboScribe en iPhone](https://renatocassola.com/resumai/es/guias/alternativa-a-otter-notta-turboscribe-iphone/): ResumAI es una app gratuita para iPhone y iPad que transcribe y resume una clase o conferencia en el aparato o en Private Cloud Compute de Apple, sin servidores nuestros.
+- [Cómo tomar notas en congresos médicos con el iPhone](https://renatocassola.com/resumai/es/guias/notas-en-congresos-medicos/): Sal de cada sesión de un congreso médico con un PDF: transcripción, fotos de las diapositivas y resumen en el iPhone o iPad, sin servidores nuestros y respetando las reglas del evento.
+- [Cómo resumir un sermón o culto en el iPhone](https://renatocassola.com/resumai/es/guias/resumen-de-sermon-o-culto/): Cómo registrar un sermón o un culto en el iPhone para estudio personal, con el audio en tu aparato y respetando la regla de la comunidad.
+- [Resumen de reunión de condominio o comunidad de vecinos en el iPhone](https://renatocassola.com/resumai/es/guias/resumen-de-reunion-de-condominio/): Cómo registrar una asamblea de condominio o de comunidad de vecinos en el iPhone para seguir lo que se dijo, sin reemplazar el acta oficial y con el audio en tu aparato.
+- [Cómo estudiar para exámenes u oposiciones con la grabación de la clase](https://renatocassola.com/resumai/es/guias/estudiar-para-examenes-con-grabacion-de-clase/): Un método para repasar clases de academia, oposiciones o exámenes de ingreso en el iPhone y el iPad, con transcripción, diapositivas y un PDF el mismo día.
+
+## Press, support
+- [Press kit](https://renatocassola.com/resumai/en/press/): Pitch, facts, icon and links for ResumAI, a Brazilian app that summarizes talks and classes on iPhone or iPad, with no servers of ours.
+- [Support](https://renatocassola.com/resumai/en/support/): Help and frequently asked questions about ResumAI.
+- [Soporte](https://renatocassola.com/resumai/es/soporte/): Ayuda y preguntas frecuentes sobre ResumAI.
+- [Kit de imprensa](https://renatocassola.com/resumai/imprensa/): Pauta, fatos, ícone e links do ResumAI, um app brasileiro que resume palestras e aulas no iPhone ou iPad, sem servidores nossos.
+- [Suporte](https://renatocassola.com/resumai/suporte/): Ajuda do ResumAI: fale com renatocecchetti@gmail.com. Respostas em até dois dias úteis, e perguntas frequentes sobre resumo, privacidade e anúncios.
+
+## Optional
+- [Privacy policy](https://renatocassola.com/resumai/en/privacy/)
+- [Terms of use](https://renatocassola.com/resumai/en/terms/)
+- [Demo audio to test the app](https://renatocassola.com/resumai/demo/)
