@@ -63,6 +63,7 @@ Key facts:
 - [Escolas matam a aprendizagem — Murilo Gun: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/murilo-gun-escolas-matam-a-aprendizagem/): Por que “terminar os estudos” é uma ideia ultrapassada, e três ideias para aprender mais rápido do que o mundo muda.
 
 ## Guías (español)
+- [Cómo grabar una clase en el iPhone con buen audio](https://renatocassola.com/resumai/es/guias/como-grabar-una-clase-en-el-iphone/): Lista para grabar una clase en el iPhone (posición, batería, No molestar, espacio) y luego transcribirla y recibir un PDF para repasar.
 - [Apple Pencil: cómo anotar una conferencia en el iPad](https://renatocassola.com/resumai/es/guias/apple-pencil-en-conferencias/): ResumAI 1.2 trae Apple Pencil en el iPad: anota directo en el resumen en PDF y lleva las marcas en el archivo exportado.
 - [Cómo estudiar con la grabación de una clase](https://renatocassola.com/resumai/es/guias/estudiar-con-grabacion-de-clase/): Un método para repasar clases con transcripción, diapositivas y resumen en el iPhone o iPad, también con Apple Pencil.
 - [Guías](https://renatocassola.com/resumai/es/guias/): Guías prácticas de ResumAI: transcribir el audio de una clase, resumir una conferencia con privacidad, estudiar con la grabación y anotar en el iPad con Apple Pencil.
