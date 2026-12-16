@@ -41,6 +41,7 @@ Key facts:
 - [How to Speak — Patrick H. Winston: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/patrick-winston-how-to-speak/): An MIT classic on how to start, use boards and slides, persuade and end a talk, from a 64-minute lecture.
 
 ## Guias (português)
+- [Volta às aulas: como organizar o semestre gravando as aulas no iPhone](https://renatocassola.com/resumai/guias/volta-as-aulas-organizar-o-semestre/): Roteiro de início de semestre: permissão dos professores, preparo do iPhone, nomes das aulas, revisão no mesmo dia e antes da prova; o conteúdo fica no aparelho ou vai só à Nuvem Privada da Apple.
 - [Alternativa ao Otter, ao Notta e ao TurboScribe no iPhone](https://renatocassola.com/resumai/guias/alternativa-ao-otter-notta-turboscribe/): O ResumAI é um app gratuito para iPhone e iPad que transcreve e resume aula ou palestra no aparelho ou na Nuvem Privada da Apple — sem servidores nossos.
 - [Como fazer anotações em congressos e eventos](https://renatocassola.com/resumai/guias/anotacoes-em-congressos/): Um registro por sessão, fotos dos slides e um resumo em PDF entre uma palestra e a próxima. O conteúdo fica no iPhone ou no iPad.
 - [Como fazer anotações em congressos médicos no iPhone](https://renatocassola.com/resumai/guias/anotacoes-em-congressos-medicos/): Como registrar sessões de um congresso médico no iPhone ou iPad, com um PDF por palestra, respeito à regra do evento e o conteúdo no aparelho.

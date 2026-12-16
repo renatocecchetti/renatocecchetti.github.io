@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://renatocassola.com/resumai/guias/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -411,6 +411,12 @@
   <url>
     <loc>https://renatocassola.com/resumai/es/guias/grabar-y-resumir-una-conferencia/</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://renatocassola.com/resumai/guias/volta-as-aulas-organizar-o-semestre/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
