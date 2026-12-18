@@ -17,6 +17,7 @@ Key facts:
 - [ResumAI (Español)](https://renatocassola.com/resumai/es/): página principal
 
 ## Guides (English)
+- [Spring semester on iPhone: how to organize and summarize your lectures](https://renatocassola.com/resumai/en/guides/spring-semester-organize-lecture-notes-iphone/): Spring semester routine on iPhone: professor permission, device setup, naming convention, 10-minute same-day review and exam prep; processed on-device or via Apple Private Cloud Compute.
 - [How to record a lecture on iPhone with good audio](https://renatocassola.com/resumai/en/guides/how-to-record-a-lecture-on-iphone/): Checklist for recording a lecture on iPhone (placement, battery, Do Not Disturb, storage), then transcribe it and get a review PDF.
 - [Apple Pencil: how to annotate a talk on iPad](https://renatocassola.com/resumai/en/guides/apple-pencil-notes-at-a-talk/): ResumAI 1.2 adds Apple Pencil support on iPad: annotate the summary PDF and keep your marks in the exported file.
 - [A condo or homeowners’ meeting summary on iPhone](https://renatocassola.com/resumai/en/guides/condo-meeting-summary/): How to record a building or homeowners’ meeting on iPhone to follow what was said, without replacing the official minutes, with the audio on your device.
