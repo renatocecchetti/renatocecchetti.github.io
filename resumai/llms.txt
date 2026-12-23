@@ -41,6 +41,7 @@ Key facts:
 - [Inside the mind of a master procrastinator — Tim Urban: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/tim-urban-inside-the-mind-of-a-master-procrastinator/): Why a procrastinator's brain gets work done only at the last minute, and why the dangerous kind of procrastination has no deadline.
 - [How to Speak — Patrick H. Winston: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/patrick-winston-how-to-speak/): An MIT classic on how to start, use boards and slides, persuade and end a talk, from a 64-minute lecture.
 - [You and Your Research — Richard Hamming](https://renatocassola.com/resumai/en/summaries/richard-hamming-you-and-your-research/): Why most people with talent never do first-class work, and the habits that separate great researchers from everyone else.
+- [Cargo Cult Science — Richard P. Feynman: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/richard-feynman-cargo-cult-science/): Why work can look scientific and still not work, and the habit Feynman puts first: do not fool yourself.
 
 ## Guias (português)
 - [Volta às aulas: como organizar o semestre gravando as aulas no iPhone](https://renatocassola.com/resumai/guias/volta-as-aulas-organizar-o-semestre/): Roteiro de início de semestre: permissão dos professores, preparo do iPhone, nomes das aulas, revisão no mesmo dia e antes da prova; o conteúdo fica no aparelho ou vai só à Nuvem Privada da Apple.
@@ -68,6 +69,7 @@ Key facts:
 - [Por dentro da mente de um mestre da procrastinação — Tim Urban: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/tim-urban-mente-de-um-mestre-da-procrastinacao/): Por que o cérebro de quem procrastina só trabalha em cima da hora, e por que a procrastinação mais perigosa é a que não tem prazo.
 - [How to Speak: como falar em público — Patrick H. Winston: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/patrick-winston-how-to-speak-como-falar-em-publico/): Um clássico do MIT sobre como começar, usar lousa e slides, convencer e terminar uma apresentação, a partir de uma aula de 64 minutos.
 - [Você e sua pesquisa (You and Your Research) — Richard Hamming: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/richard-hamming-voce-e-sua-pesquisa/): Por que tanta gente talentosa nunca faz um trabalho de primeira linha, e os hábitos que separam os grandes pesquisadores dos demais.
+- [Cargo Cult Science: não engane a si mesmo — Richard P. Feynman: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/richard-feynman-cargo-cult-science-nao-se-engane/): Por que um trabalho pode parecer científico e não funcionar, e o hábito que Feynman põe em primeiro lugar: não enganar a si mesmo.
 
 ## Guías (español)
 - [Vuelta a clases en el iPhone: cómo organizar y resumir tus clases](https://renatocassola.com/resumai/es/guias/vuelta-a-clases-organizar-el-semestre/): Rutina de vuelta a clases en el iPhone: permiso del profesor, preparación del aparato, nombres ordenados, repaso de 10 minutos el mismo día y preparación de exámenes; procesado en el dispositivo o en Private Cloud Compute de Apple.
