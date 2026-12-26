@@ -17,6 +17,7 @@ Key facts:
 - [ResumAI (Español)](https://renatocassola.com/resumai/es/): página principal
 
 ## Guides (English)
+- [Cornell notes template: free printable PDF](https://renatocassola.com/resumai/en/guides/cornell-notes-template-pdf/): Four free printable sheets in US Letter and A4 (lined, grid, dotted and blank), no sign-up, with steps for class and review.
 - [Spring semester on iPhone: how to organize and summarize your lectures](https://renatocassola.com/resumai/en/guides/spring-semester-organize-lecture-notes-iphone/): Spring semester routine on iPhone: professor permission, device setup, naming convention, 10-minute same-day review and exam prep; processed on-device or via Apple Private Cloud Compute.
 - [How to record a lecture on iPhone with good audio](https://renatocassola.com/resumai/en/guides/how-to-record-a-lecture-on-iphone/): Checklist for recording a lecture on iPhone (placement, battery, Do Not Disturb, storage), then transcribe it and get a review PDF.
 - [Apple Pencil: how to annotate a talk on iPad](https://renatocassola.com/resumai/en/guides/apple-pencil-notes-at-a-talk/): ResumAI 1.2 adds Apple Pencil support on iPad: annotate the summary PDF and keep your marks in the exported file.
@@ -43,6 +44,7 @@ Key facts:
 - [Cargo Cult Science — Richard P. Feynman: one-page summary + PDF](https://renatocassola.com/resumai/en/summaries/richard-feynman-cargo-cult-science/): Why work can look scientific and still not work, and the habit Feynman puts first: do not fool yourself.
 
 ## Guias (português)
+- [Método Cornell: folha para imprimir em PDF](https://renatocassola.com/resumai/guias/metodo-cornell-folha-para-imprimir/): Quatro folhas A4 grátis (pautada, quadriculada, pontilhada e lisa), sem cadastro, com o passo a passo para usar na aula e na revisão.
 - [Volta às aulas: como organizar o semestre gravando as aulas no iPhone](https://renatocassola.com/resumai/guias/volta-as-aulas-organizar-o-semestre/): Roteiro de início de semestre: permissão dos professores, preparo do iPhone, nomes das aulas, revisão no mesmo dia e antes da prova; o conteúdo fica no aparelho ou vai só à Nuvem Privada da Apple.
 - [Alternativa ao Otter, ao Notta e ao TurboScribe no iPhone](https://renatocassola.com/resumai/guias/alternativa-ao-otter-notta-turboscribe/): O ResumAI é um app gratuito para iPhone e iPad que transcreve e resume aula ou palestra no aparelho ou na Nuvem Privada da Apple — sem servidores nossos.
 - [Como fazer anotações em congressos e eventos](https://renatocassola.com/resumai/guias/anotacoes-em-congressos/): Um registro por sessão, fotos dos slides e um resumo em PDF entre uma palestra e a próxima. O conteúdo fica no iPhone ou no iPad.
@@ -71,6 +73,7 @@ Key facts:
 - [Cargo Cult Science: não engane a si mesmo — Richard P. Feynman: resumo em 1 página + PDF](https://renatocassola.com/resumai/resumos/richard-feynman-cargo-cult-science-nao-se-engane/): Por que um trabalho pode parecer científico e não funcionar, e o hábito que Feynman põe em primeiro lugar: não enganar a si mesmo.
 
 ## Guías (español)
+- [Método Cornell: plantilla para imprimir en PDF](https://renatocassola.com/resumai/es/guias/metodo-cornell-plantilla-para-imprimir/): Cuatro hojas gratis en A4 y carta (rayada, cuadriculada, punteada y lisa), sin registro, con los pasos para usarlas en clase y al repasar.
 - [Resúmenes en 1 página de charlas famosas](https://renatocassola.com/resumai/es/resumenes/): Colección con PDF gratis, crédito y enlace al original
 - [En la mente de un maestro de la procrastinación — Tim Urban: resumen en 1 página + PDF](https://renatocassola.com/resumai/es/resumenes/tim-urban-la-mente-de-un-maestro-de-la-procrastinacion/): Por qué el cerebro de quien procrastina solo trabaja a última hora, y por qué la procrastinación más peligrosa es la que no tiene fecha límite.
 - [Discurso de Steve Jobs en Stanford (2005): resumen en 1 página + PDF](https://renatocassola.com/resumai/es/resumenes/steve-jobs-discurso-stanford-2005/): Tres historias sobre confiar en la curiosidad, encontrar un trabajo que amas y usar el hecho de que el tiempo es limitado para tomar grandes decisiones.
